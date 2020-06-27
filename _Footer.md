@@ -1,4 +1,5 @@
 # Our team produce the app that recommend clothes according to the daily temperature. #
+Our App Trailer Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
 
 ## How to Use an Application ##
 1. User take picture their real clothes
