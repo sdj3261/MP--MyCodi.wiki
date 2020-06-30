@@ -1,6 +1,8 @@
 # MP Team B produce the app that recommend clothes according to the daily temperature. #
 Our App Trailer Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
 
+***
+
 # How to Use an Application #
 ##
 1. User take picture their real clothes
@@ -20,8 +22,30 @@ ex) shirts , jeans, jacket, coat
 12. other thing.
 ##
 
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjIw/MDAxNTkzNTE2MDE5MDA1.h_y_ZgA0ebpsu4p1zFd_c0IFlzejQJ7ecrmVB_oBd_Yg.sjQZl-9WRmgDUJBiYvryPhvG_gGkRWRgvw6ufGkmT7Mg.PNG.tlsehdwo7/그림1.png?type=w966)
 
-## How we USE API ? ##
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjIx/MDAxNTkzNTE2MDE5MDAz.R9vqpUhwk4eqKQasTKziDaioDhPc6A0Z0MJr7Sz6LIgg.7_Uwl1FWL77TtbSqRRefvg548qvn-KQuPScHEDtI17wg.PNG.tlsehdwo7/그림2.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfNDUg/MDAxNTkzNTE2MDE4OTk0.2vB8lCtW8lWT1-Lbkizox1ittPJc8fTDp1K_7thkPeAg.NXkeN4RebZ-L6JoiCK20wP5vUCs2ODl2Odp63WjIskog.PNG.tlsehdwo7/그림3.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTE4/MDAxNTkzNTE2MDE4OTk3.P4o4KX_uLCxit0oUTsMZXg69jJWdd6HVEZm6ArvAtD0g.KIJib2TcYohpBMd6fK7AOWifs9YCxx_VjxkKFfMVWTsg.PNG.tlsehdwo7/그림4.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTE5/MDAxNTkzNTE2MDE5MDAz.raCm5EL3vbZQVYpKEzAaFPkKy0hjJLVgnCb4dVJvezsg.lrGevwPeWz00fohUJL84UeaS7K9ELonH9xvCfnLMcwIg.PNG.tlsehdwo7/그림5.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfNjAg/MDAxNTkzNTE2MDE5MzAz.pmVjaPqrks6vChWdGcfPYRQMIq-z4tem7gXN8woxbEEg.mmAAdkncYZj0ilI-HxpxH4AQogrP6Pp32t3pA33nwhYg.PNG.tlsehdwo7/그림7.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjU3/MDAxNTkzNTE2MDE5MzA5.u3dXrOsYZ92muDA9nEytSgFBCi5gVfhwm_r_XXK0pkYg.GDz3A8-hXt0wQofJY1Yw5Ki3Pk917elYFCOCgS2ZwDcg.PNG.tlsehdwo7/그림8.png?type=w966)
+
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMyAg/MDAxNTkzNTE2MDE5MzQx.6rqigDGA5_bpTXDyV9UiE5mj2C0FTCbbd8iQTy3tAXwg.iIr6gB5N4u_zSNIk31gd6dIHFY5ZS3iVeZJWdz-zRNQg.PNG.tlsehdwo7/그림9.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfNTcg/MDAxNTkzNTE2MDE5MzAz.COKVo6qitOSaGpZPBTNpeEzyWr2ADDyPMy2pSbTBIZEg.42uvu2MUIvgvrJsB4_LKMlznmFBxmRN-JA5gxdaD8q4g.PNG.tlsehdwo7/그림10.png?type=w966)
+
+https://postfiles.pstatic.net/MjAyMDA2MzBfMTU0/MDAxNTkzNTE2MDE4OTU2.giubfqU3NdXAQb9fH17i86vFbq5pLi-qiorXdt7VV5Ig.nChenZ_JSF8VOD2V6vZ6Wk0bWz82zntzKvkdfSy79c4g.PNG.tlsehdwo7/그림6.png?type=w966
+
+***
+
+## How We use API ? ##
 ###
 ![](https://th.bing.com/th/id/OIP._6a-oGLT6vRXAACrZ5uFWAHaD4?w=322&h=180&c=7&o=5&dpr=1.5&pid=1.7) <br> 
 1.Google Mobile Vision API <br> <br>
@@ -30,12 +54,15 @@ It was difficult to extract only the information about clothes in the photo, bec
 <br> </br>
 2.Open Weather API 
 <br> </br>
+<br > </br>
 Openweather weather api brings outdoor weather information.
 Using this, the temperature is measured in real time and recommended for today's wear.
 <br> </br>
 
 ![](https://th.bing.com/th/id/OIP.u7EpPp7ZwntdeAE5VJnQAgAAAA?w=209&h=161&c=7&o=5&dpr=1.5&pid=1.7) 
 
+
+***
 
 ## Design ## 
 1. When the app starts, it shows through the splash image.
