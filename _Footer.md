@@ -41,7 +41,7 @@ ex) shirts , jeans, jacket, coat
 
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfNTcg/MDAxNTkzNTE2MDE5MzAz.COKVo6qitOSaGpZPBTNpeEzyWr2ADDyPMy2pSbTBIZEg.42uvu2MUIvgvrJsB4_LKMlznmFBxmRN-JA5gxdaD8q4g.PNG.tlsehdwo7/그림10.png?type=w966)
 
-https://postfiles.pstatic.net/MjAyMDA2MzBfMTU0/MDAxNTkzNTE2MDE4OTU2.giubfqU3NdXAQb9fH17i86vFbq5pLi-qiorXdt7VV5Ig.nChenZ_JSF8VOD2V6vZ6Wk0bWz82zntzKvkdfSy79c4g.PNG.tlsehdwo7/그림6.png?type=w966
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTU0/MDAxNTkzNTE2MDE4OTU2.giubfqU3NdXAQb9fH17i86vFbq5pLi-qiorXdt7VV5Ig.nChenZ_JSF8VOD2V6vZ6Wk0bWz82zntzKvkdfSy79c4g.PNG.tlsehdwo7/그림6.png?type=w966)
 
 ***
 
