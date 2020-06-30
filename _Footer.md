@@ -25,7 +25,7 @@ ex) shirts , jeans, jacket, coat
 
 ## How we USE API ? ##
 ###
-1.Google Mobile Vision API
+1.Google Mobile Vision API <br>
 When the Google mobile vision API analyzes a photo, all information in the photo is sent as a percentage.
 It was difficult to extract only the information about clothes in the photo, because even the smallest part in the photo is analyzed and sent.
 
