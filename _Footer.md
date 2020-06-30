@@ -27,7 +27,8 @@ ex) shirts , jeans, jacket, coat
 1.Google Mobile Vision API <br> <br>
 When the Google mobile vision API analyzes a photo, all information in the photo is sent as a percentage.
 It was difficult to extract only the information about clothes in the photo, because even the smallest part in the photo is analyzed and sent.
-2.Open Weather API <br>
+<br> </br>
+2.Open Weather API 
 ![](https://th.bing.com/th/id/OIP.u7EpPp7ZwntdeAE5VJnQAgAAAA?w=209&h=161&c=7&o=5&dpr=1.5&pid=1.7) 
 <br> </br>
 Openweather weather api brings outdoor weather information.
