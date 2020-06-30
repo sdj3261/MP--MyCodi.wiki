@@ -25,13 +25,14 @@ ex) shirts , jeans, jacket, coat
 
 ## How we USE API ? ##
 ###
-1.Google Mobile Vision API <br>
+1.Google Mobile Vision API <br> <br>
 When the Google mobile vision API analyzes a photo, all information in the photo is sent as a percentage.
 It was difficult to extract only the information about clothes in the photo, because even the smallest part in the photo is analyzed and sent.
 
+2.Open Weather API <br> <br>
+Openweather weather api brings outdoor weather information.
+Using this, the temperature is measured in real time and recommended for today's wear.
 
-
-2.Open Weather API
 
 
 
