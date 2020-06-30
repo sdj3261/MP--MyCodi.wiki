@@ -17,6 +17,24 @@ ex) shirts , jeans, jacket, coat
 10. Passing information from google page that pictures information
 11. send message to user that recommend clothes
 12. other thing.
+
+
+
+
+
+
+##How we USE API ?##
+###
+1.Google Mobile Vision API
+When the Google mobile vision API analyzes a photo, all information in the photo is sent as a percentage.
+It was difficult to extract only the information about clothes in the photo, because even the smallest part in the photo is analyzed and sent.
+
+
+
+2.Open Weather API
+
+
+
 ## Design ## 
 1. When the app starts, it shows through the splash image.
 2. Overall, it shows sophisticated ui through dark colors and background pictures.
