@@ -32,8 +32,6 @@ ex) shirts , jeans, jacket, coat
 
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTE5/MDAxNTkzNTE2MDE5MDAz.raCm5EL3vbZQVYpKEzAaFPkKy0hjJLVgnCb4dVJvezsg.lrGevwPeWz00fohUJL84UeaS7K9ELonH9xvCfnLMcwIg.PNG.tlsehdwo7/그림5.png?type=w966)
 
-![](https://postfiles.pstatic.net/MjAyMDA2MzBfNjAg/MDAxNTkzNTE2MDE5MzAz.pmVjaPqrks6vChWdGcfPYRQMIq-z4tem7gXN8woxbEEg.mmAAdkncYZj0ilI-HxpxH4AQogrP6Pp32t3pA33nwhYg.PNG.tlsehdwo7/그림7.png?type=w966)
-
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjU3/MDAxNTkzNTE2MDE5MzA5.u3dXrOsYZ92muDA9nEytSgFBCi5gVfhwm_r_XXK0pkYg.GDz3A8-hXt0wQofJY1Yw5Ki3Pk917elYFCOCgS2ZwDcg.PNG.tlsehdwo7/그림8.png?type=w966)
 
 
@@ -42,6 +40,8 @@ ex) shirts , jeans, jacket, coat
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfNTcg/MDAxNTkzNTE2MDE5MzAz.COKVo6qitOSaGpZPBTNpeEzyWr2ADDyPMy2pSbTBIZEg.42uvu2MUIvgvrJsB4_LKMlznmFBxmRN-JA5gxdaD8q4g.PNG.tlsehdwo7/그림10.png?type=w966)
 
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTU0/MDAxNTkzNTE2MDE4OTU2.giubfqU3NdXAQb9fH17i86vFbq5pLi-qiorXdt7VV5Ig.nChenZ_JSF8VOD2V6vZ6Wk0bWz82zntzKvkdfSy79c4g.PNG.tlsehdwo7/그림6.png?type=w966)
+
+![](https://postfiles.pstatic.net/MjAyMDA2MzBfNjAg/MDAxNTkzNTE2MDE5MzAz.pmVjaPqrks6vChWdGcfPYRQMIq-z4tem7gXN8woxbEEg.mmAAdkncYZj0ilI-HxpxH4AQogrP6Pp32t3pA33nwhYg.PNG.tlsehdwo7/그림7.png?type=w966)
 
 ***
 
