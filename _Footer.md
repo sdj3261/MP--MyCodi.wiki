@@ -1,7 +1,8 @@
 # MP Team B produce the app that recommend clothes according to the daily temperature. #
 Our App Trailer Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
 
-## How to Use an Application ##
+# How to Use an Application #
+##
 1. User take picture their real clothes
 2. Google Mobile Vision API find the information clothes 
 ex) shirts , jeans, jacket, coat
@@ -17,7 +18,7 @@ ex) shirts , jeans, jacket, coat
 10. Passing information from google page that pictures information
 11. send message to user that recommend clothes
 12. other thing.
-
+##
 
 
 ## How we USE API ? ##
