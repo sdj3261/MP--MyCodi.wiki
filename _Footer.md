@@ -22,26 +22,36 @@ ex) shirts , jeans, jacket, coat
 11. send message to user that recommend clothes
 12. other thing.
 ##
+<hr></hr>
 
+# Function With ScreenShot #
+### **1.Main Image**
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjIw/MDAxNTkzNTE2MDE5MDA1.h_y_ZgA0ebpsu4p1zFd_c0IFlzejQJ7ecrmVB_oBd_Yg.sjQZl-9WRmgDUJBiYvryPhvG_gGkRWRgvw6ufGkmT7Mg.PNG.tlsehdwo7/그림1.png?type=w966)
 
+### **2.Select Image File**
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjIx/MDAxNTkzNTE2MDE5MDAz.R9vqpUhwk4eqKQasTKziDaioDhPc6A0Z0MJr7Sz6LIgg.7_Uwl1FWL77TtbSqRRefvg548qvn-KQuPScHEDtI17wg.PNG.tlsehdwo7/그림2.png?type=w966)
-
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfNDUg/MDAxNTkzNTE2MDE4OTk0.2vB8lCtW8lWT1-Lbkizox1ittPJc8fTDp1K_7thkPeAg.NXkeN4RebZ-L6JoiCK20wP5vUCs2ODl2Odp63WjIskog.PNG.tlsehdwo7/그림3.png?type=w966)
 
+### **3.Save in closet**
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTE4/MDAxNTkzNTE2MDE4OTk3.P4o4KX_uLCxit0oUTsMZXg69jJWdd6HVEZm6ArvAtD0g.KIJib2TcYohpBMd6fK7AOWifs9YCxx_VjxkKFfMVWTsg.PNG.tlsehdwo7/그림4.png?type=w966)
-
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTE5/MDAxNTkzNTE2MDE5MDAz.raCm5EL3vbZQVYpKEzAaFPkKy0hjJLVgnCb4dVJvezsg.lrGevwPeWz00fohUJL84UeaS7K9ELonH9xvCfnLMcwIg.PNG.tlsehdwo7/그림5.png?type=w966)
-
+### **4.Today's Cloth Recommendation**
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMjU3/MDAxNTkzNTE2MDE5MzA5.u3dXrOsYZ92muDA9nEytSgFBCi5gVfhwm_r_XXK0pkYg.GDz3A8-hXt0wQofJY1Yw5Ki3Pk917elYFCOCgS2ZwDcg.PNG.tlsehdwo7/그림8.png?type=w966)
-
-
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMyAg/MDAxNTkzNTE2MDE5MzQx.6rqigDGA5_bpTXDyV9UiE5mj2C0FTCbbd8iQTy3tAXwg.iIr6gB5N4u_zSNIk31gd6dIHFY5ZS3iVeZJWdz-zRNQg.PNG.tlsehdwo7/그림9.png?type=w966)
-
+<br></br>
+### **5.Today's Weather**
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfNTcg/MDAxNTkzNTE2MDE5MzAz.COKVo6qitOSaGpZPBTNpeEzyWr2ADDyPMy2pSbTBIZEg.42uvu2MUIvgvrJsB4_LKMlznmFBxmRN-JA5gxdaD8q4g.PNG.tlsehdwo7/그림10.png?type=w966)
-
+<br></br>
+### **6.Notification to User**
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfMTU0/MDAxNTkzNTE2MDE4OTU2.giubfqU3NdXAQb9fH17i86vFbq5pLi-qiorXdt7VV5Ig.nChenZ_JSF8VOD2V6vZ6Wk0bWz82zntzKvkdfSy79c4g.PNG.tlsehdwo7/그림6.png?type=w966)
-
+<br></br>
 ![](https://postfiles.pstatic.net/MjAyMDA2MzBfNjAg/MDAxNTkzNTE2MDE5MzAz.pmVjaPqrks6vChWdGcfPYRQMIq-z4tem7gXN8woxbEEg.mmAAdkncYZj0ilI-HxpxH4AQogrP6Pp32t3pA33nwhYg.PNG.tlsehdwo7/그림7.png?type=w966)
 
 ***
