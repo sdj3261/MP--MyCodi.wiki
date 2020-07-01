@@ -4,6 +4,11 @@ Our App Trailer Viedo https://www.youtube.com/watch?v=aFMYY7IcWwM
 
 ***
 
+# Object #
+![](https://postfiles.pstatic.net/MjAyMDA3MDFfMTMw/MDAxNTkzNTk1MzUyNTE5.KjX376fCxBzjWkkX1PtEZvYdhhoHLXSHVjNx-YNfXE8g.i7IdDvpvAoqU1y4w32SiHr23fOzdBCvCW-VgL6LesMYg.PNG.tlsehdwo7/그림11.PNG?type=w966)
+
+***
+
 # How to Use an Application #
 ##
 1. User take picture their real clothes
@@ -74,6 +79,18 @@ Using this, the temperature is measured in real time and recommended for today's
 ![](https://th.bing.com/th/id/OIP.u7EpPp7ZwntdeAE5VJnQAgAAAA?w=209&h=161&c=7&o=5&dpr=1.5&pid=1.7) 
 
 
+***
+
+
+## Exception Handling ## 
+1. You're using the app if other to get a picture not of the clothes, we can't push them in the closet.
+<hr></hr>
+![](https://postfiles.pstatic.net/MjAyMDA3MDFfMjkx/MDAxNTkzNTk2NDUwNTA1.ZQc-2RrOUZT392lwhri7OQJYhGCAV_qmfzvSy8u46okg.PtyWv0iK4LJIeiLT-O-sL0phRNwS6fvXSup-oLnkcx8g.PNG.tlsehdwo7/exception1.png?type=w966)
+<hr></hr>
+2. If you want to put a picture of the same clothes, it won't be added to the closet.
+<hr>
+![](https://postfiles.pstatic.net/MjAyMDA3MDFfMjg5/MDAxNTkzNTk2NDUwNTAw.JIc7BiOQX1PTpQIgMAy7JItAJWtwHW5cr06pGxQhzkMg.a3nt66FM55Fu7DYKzZux8GsmnKbaEZcRkEzdZ9zOR2gg.PNG.tlsehdwo7/exception2.png?type=w966)
+</hr>
 ***
 
 ## Design ## 
